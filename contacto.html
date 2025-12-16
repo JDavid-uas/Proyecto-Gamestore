@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Gamer | GamerStore</title>
+    <link rel="stylesheet" href="contacto.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">🎮GamerStore</h1>
+
+            <ul class="nav-links">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Productos</a></li>
+                <li><a href="#">Accesorios</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+
+            <div class="icons">
+                <button id="btnLogin">Iniciar Sesión</button>
+                <button id="btnRegister">Registrarse</button>
+
+                <div class="carrito">
+                    🛒 <span id="contadorCarrito">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="contacto" class="contact-section">
+        <div class="contact-content">
+            <h2>Contáctanos</h2>
+            <p>¿Tienes alguna pregunta, sugerencia o problema? Estamos aquí para ayudarte.</p>
+            
+            <div class="contact-info-grid">
+                <div class="contact-item">
+                    <h3>📧 Correo Electrónico</h3>
+                    <p>soporte@gamerstore.com</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📱 Teléfono</h3>
+                    <p>+52 55 1234 5678</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📍 Ubicación</h3>
+                    <p>Ciudad Gamer, Calle Pixel #101</p>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <h3>Envíanos un Mensaje</h3>
+                <input type="text" placeholder="Tu Nombre" required>
+                <input type="email" placeholder="Tu Correo Electrónico" required>
+                <textarea placeholder="Tu Mensaje" rows="5" required></textarea>
+                <button type="submit" class="btn-submit">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    
+
+
+    <script src="contacto.js"></script>
+</body>
+</html>

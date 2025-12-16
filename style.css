@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* style.css */
+
+/* --- VARIABLES --- */
+:root {
+    --color-morado-fuerte: #4B0082; /* Morado Oscuro/Índigo para NAVBAR */
+    --color-morado-simple: #9932CC; /* Morado Medio para botón de "Comprar Ahora" */
+    --color-texto: #fff;
+    --color-fondo-card: #2c2c2c;
+    --color-resaltado: #ffcc00; /* Dorado */
+    --color-verde-carrito: #28a745;
+}
+
+/* --- 1. FONDO GENERAL (MORADO PROMOCIONAL) --- */
+body {
+    /* Fondo Degradado (Morado de promoción) */
+    background: linear-gradient(135deg, #4b0082 0%, #7d2ae8 50%, #b366ff 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    color: var(--color-texto);
+}
+
+/* --- 2. NAVBAR (MORADO FUERTE) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: var(--color-morado-fuerte); /* Morado Fuerte */
+    color: var(--color-texto);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: var(--color-resaltado);
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icons button {
+    background-color: transparent;
+    border: 2px solid var(--color-texto);
+    color: var(--color-texto);
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.icons button:hover {
+    background-color: var(--color-resaltado);
+    border-color: var(--color-resaltado);
+    color: #000;
+}
+
+.carrito {
+    font-size: 1.5rem;
+    cursor: pointer;
+    position: relative;
+    padding: 5px;
+}
+
+#contadorCarrito {
+    background-color: red;
+    border-radius: 50%;
+    padding: 2px 7px;
+    font-size: 0.8rem;
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    line-height: 1; /* Asegura que el número esté bien centrado */
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px;
+    min-height: 400px;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: var(--color-resaltado);
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* --- 3. BOTÓN COMPRAR AHORA (MORADO SIMPLE) --- */
+.btn-hero {
+    background-color: var(--color-morado-simple); /* Morado Simple/Medio */
+    color: var(--color-texto);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-hero:hover {
+    background-color: #7b29ad; /* Tono ligeramente más oscuro al pasar el mouse */
+    transform: translateY(-2px);
+}
+
+/* --- MODALES --- */
+.modal {
+    display: none; /* Oculto por defecto */
+    position: fixed;
+    z-index: 1001;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.7); /* Fondo oscuro */
+    padding-top: 60px;
+}
+
+.modal-content {
+    background-color: var(--color-fondo-card);
+    margin: 5% auto; /* Centrar modal */
+    padding: 30px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.modal-content h2 {
+    color: var(--color-resaltado);
+    margin-bottom: 20px;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 5px;
+    background-color: #3f3f3f;
+    color: var(--color-texto);
+}
+
+.modal-content button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.modal-content button:first-of-type { /* Botones de Acceder/Registrarse */
+    background-color: var(--color-morado-simple);
+    color: white;
+}
+
+.modal-content button.cerrar {
+    background-color: #dc3545; /* Rojo para cerrar */
+    color: white;
+}

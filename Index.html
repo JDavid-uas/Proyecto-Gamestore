@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Gamer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">🎮GamerStore</h1>
+
+            <ul class="nav-links">
+             <li><a href="Index.html">Inicio</a></li>
+             <li><a href="comprar.html">Videojuegos</a></li>
+             <li><a href="comprar.html">Accesorios</a></li>
+    
+             <li><a href="contacto.html">Contacto</a></li> 
+            </ul>
+
+            <div class="icons">
+                <button id="btnLogin">Iniciar Sesión</button>
+                <button id="btnRegister">Registrarse</button>
+
+                <div class="carrito">
+                    🛒 <span id="contadorCarrito">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Bienvenido a GamerStore</h2>
+            <p>La mejor tienda de videojuegos y accesorios con ofertas exclusivas.</p>
+            <a href="comprar.html">
+                <button class="btn-hero">Comprar Ahora</button>
+            </a>
+        </div>
+    </section>
+
+    <!-- MODAL LOGIN -->
+    <div id="modalLogin" class="modal">
+        <div class="modal-content">
+            <h2>Iniciar Sesión</h2>
+            <input id="loginUser" type="text" placeholder="Usuario">
+            <input id="loginPass" type="password" placeholder="Contraseña">
+            <button onclick="iniciarSesion()">Acceder</button>
+            <button class="cerrar" onclick="cerrarModal('modalLogin')">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- MODAL REGISTER -->
+    <div id="modalRegister" class="modal">
+        <div class="modal-content">
+            <h2>Crear Cuenta</h2>
+            <input id="regUser" type="text" placeholder="Usuario">
+            <input id="regEmail" type="email" placeholder="Correo">
+            <input id="regPass" type="password" placeholder="Contraseña">
+            <button onclick="registrarUsuario()">Registrarse</button>
+            <button class="cerrar" onclick="cerrarModal('modalRegister')">Cerrar</button>
+        </div>
+    </div>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
+

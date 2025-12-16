@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+    
+    <style>
+        /* Variables de ejemplo (asumidas para que tus estilos funcionen) */
+        :root {
+            --color-principal: #fff; /* Blanco para encabezado */
+            --color-texto: #fff;     /* Texto blanco */
+            --color-resaltado: #ffcc00; /* Amarillo/Dorado para resaltar precios */
+        }
+        
+        /* --- ESTILOS GENERALES Y FONDO DE PROMOCIÓN (MORADO) --- */
+        body {
+            /* Degradado Morado Dinámico (usado para promoción) */
+            background: linear-gradient(135deg, #4b0082 0%, #9932cc 50%, #ee82ee 100%);
+            background-attachment: fixed; /* Mantiene el degradado fijo al hacer scroll */
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: var(--color-texto); /* Asegura que el texto general sea legible */
+        }
+
+        /* --- NAVBAR --- */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: rgba(0, 0, 0, 0.8);
+            color: #fff;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        .nav-links li a {
+            color: #fff;
+            text-decoration: none;
+        }
+        
+        /* Fragmento CSS adicional del archivo original (ajustado/limpiado) */
+        /*
+        align-items::after {
+            .icons button {
+                margin-right: 10px;
+                padding: 5px 10px;
+            }
+        }
+        */
+        
+        /* --- PRODUCTOS --- */
+
+        .productos-grid {
+            padding: 80px 5%;
+            text-align: center;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Crea un layout responsivo */
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .productos-grid h2 {
+            font-size: 2.5rem;
+            color: var(--color-principal);
+            margin-bottom: 40px;
+        }
+
+        .producto-card {
+            background-color: #2c2c2c;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .producto-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.7);
+        }
+
+        .producto-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .producto-nombre {
+            font-size: 1.3rem;
+            color: var(--color-texto);
+            margin-bottom: 10px;
+        }
+
+        .producto-precio {
+            font-size: 1.5rem;
+            color: var(--color-resaltado);
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .btn-carrito {
+            background-color: #28a745; /* Verde para el carrito */
+            color: var(--color-texto);
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            width: 100%;
+        }
+
+        .btn-carrito:hover {
+            background-color: #1e7e34;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">🎮Productos</h1>
+
+            <ul class="nav-links">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Videojuegos</a></li>
+                <li><a href="#">Accesorios</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section class="productos-grid">
+        <div class="producto-card">
+            <img src="SCUM.jpeg" alt="SCUM" class="producto-img">
+            <h3 class="producto-nombre">SCUM</h3>
+            <p class="producto-precio">$109.99 USD</p>
+            <button class="btn-carrito" data-id="1">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="Game. Audifono.jpg" alt="Audífonos Gamer HyperX" class="producto-img">
+            <h3 class="producto-nombre">Audífonos Gamer HyperX</h3>
+            <p class="producto-precio">$189.99 USD</p>
+            <button class="btn-carrito" data-id="2">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="Game. EldenRing.jpg" alt="Elden Ring" class="producto-img">
+            <h3 class="producto-nombre">Elden Ring</h3>
+            <p class="producto-precio">$149.99 USD</p>
+            <button class="btn-carrito" data-id="3">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="Game. Cyberpunk.jpg" alt="CyberPunk 2077" class="producto-img">
+            <h3 class="producto-nombre">CyberPunk 2077</h3>
+            <p class="producto-precio">$100.00 USD</p>
+            <button class="btn-carrito" data-id="4">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="Resident.jpeg" alt="Resident" class="producto-img">
+            <h3 class="producto-nombre">Resident</h3>
+            <p class="producto-precio">$199.00 USD</p>
+            <button class="btn-carrito" data-id="5">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="Game. Valhalla.jpg" alt="Assassin's Creed Valhalla" class="producto-img">
+            <h3 class="producto-nombre">Assassin's Creed Valhalla</h3>
+            <p class="producto-precio">$145.00 USD</p>
+            <button class="btn-carrito" data-id="6">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="Game. Last us.jpg" alt="The Last of US" class="producto-img">
+            <h3 class="producto-nombre">The Last of US</h3>
+            <p class="producto-precio">$145.00 USD</p>
+            <button class="btn-carrito" data-id="7">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="Game. Control.jpg" alt="Control XBOX" class="producto-img">
+            <h3 class="producto-nombre">Control XBOX</h3>
+            <p class="producto-precio">$120.00 USD</p>
+            <button class="btn-carrito" data-id="8">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="Game. Mario.jpg" alt="Mario Bros vs Donkey kong" class="producto-img">
+            <h3 class="producto-nombre">Mario Bros vs Donkey kong</h3>
+            <p class="producto-precio">$179.00 USD</p>
+            <button class="btn-carrito" data-id="9">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="access-2.jpg" alt="Mouse Gaming Logitech" class="producto-img">
+            <h3 class="producto-nombre">Mouse Gaming Logitech</h3>
+            <p class="producto-precio">$150.00 USD</p>
+            <button class="btn-carrito" data-id="10">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="access-2.jpg" alt="Mouse Gaming Logitech" class="producto-img">
+            <h3 class="producto-nombre">Mouse Gaming Logitech</h3>
+            <p class="producto-precio">$145.00 USD</p>
+            <button class="btn-carrito" data-id="11">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="access-2.jpg" alt="Mouse Gaming Logitech" class="producto-img">
+            <h3 class="producto-nombre">Mouse Gaming Logitech</h3>
+            <p class="producto-precio">$200.00 USD</p>
+            <button class="btn-carrito" data-id="12">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="access-2.jpg" alt="Mouse Gaming Logitech" class="producto-img">
+            <h3 class="producto-nombre">Mouse Gaming Logitech</h3>
+            <p class="producto-precio">$100.00 USD</p>
+            <button class="btn-carrito" data-id="13">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="access-2.jpg" alt="Mouse Gaming Logitech" class="producto-img">
+            <h3 class="producto-nombre">Mouse Gaming Logitech</h3>
+            <p class="producto-precio">$129.00 USD</p>
+            <button class="btn-carrito" data-id="14">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="access-2.jpg" alt="Mouse Gaming Logitech" class="producto-img">
+            <h3 class="producto-nombre">Mouse Gaming Logitech</h3>
+            <p class="producto-precio">$149.00 USD</p>
+            <button class="btn-carrito" data-id="15">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="access-2.jpg" alt="Mouse Gaming Logitech" class="producto-img">
+            <h3 class="producto-nombre">Mouse Gaming Logitech</h3>
+            <p class="producto-precio">$139.00 USD</p>
+            <button class="btn-carrito" data-id="16">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="access-2.jpg" alt="Mouse Gaming Logitech" class="producto-img">
+            <h3 class="producto-nombre">Mouse Gaming Logitech</h3>
+            <p class="producto-precio">$150.00 USD</p>
+            <button class="btn-carrito" data-id="17">🛒Añadir al Carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="access-2.jpg" alt="Mouse Gaming Logitech" class="producto-img">
+            <h3 class="producto-nombre">Mouse Gaming Logitech</h3>
+            <p class="producto-precio">$199.00 USD</p>
+            <button class="btn-carrito" data-id="18">🛒Añadir al Carrito</button>
+        </div>
+
+
+    </section>
+
+    
+
+</body>
+</html>
